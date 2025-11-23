@@ -1,0 +1,2 @@
+# lightweightnode-go
+Python script
